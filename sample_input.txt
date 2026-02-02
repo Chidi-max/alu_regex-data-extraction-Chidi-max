@@ -1,0 +1,22 @@
+Contact us at support@example.com or sales@company.co.uk for help.
+Also try firstname.lastname@company.co.uk with the plus sign: user+tag@example.org
+
+Visit https://www.example.com and https://subdomain.example.org/page for more info.
+Or with a query: https://example.com/search?q=test&page=1
+
+Call us: (555) 123-4567, 555-987-6543, or 555.111.2222.
+Spaces instead of dashes: 555 123 4567
+
+Payment: Card 1234 5678 9012 3456 or 1234-5678-9012-3456.
+
+Meeting times: 14:30, 09:15, 2:30 PM, 11:45 AM.
+Also 9:00 am and 12:30 PM
+
+Web page: <p>Hello</p> <div class="container"> <img src="logo.png" alt="Logo">
+
+Social: #python #regex #coding #ThisIsAHashtag
+
+Prices: $19.99, $1,234.56, $9.00, $100 (no decimals)
+Extra spaces:  user@test.com   and  #hashtag   and  $42.00
+
+Trailing punctuation: support@test.com. Or call (555) 999-8888.

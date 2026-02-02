@@ -1,0 +1,9 @@
+Support Ticket #2847 - Raw response from customer form (2024-01-15)
+
+Customer wrote:
+"Hi, I need help with my order. My email is john.doe@gmail.com and my phone is (555) 794-6095.
+I tried to pay with card 4532 1234 5678 9010 but it failed. The total was $89.99.
+I saw the page at https://support.example.com/help?ref=order#section-2.
+Please call me back before 3:00 PM or after 09:00. Thanks! #urgent #order-help"
+
+Log excerpt: Form submitted at 14:30. Tags: <form id="checkout">, <input type="email">. Price shown: $1,299.00.

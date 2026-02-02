@@ -1,0 +1,77 @@
+Sample output when running: python extract.py sample_input.txt
+
+--- Extracted Data ---
+
+{
+  "emails": [
+    "su***@example.com",
+    "sa***@company.co.uk",
+    "fi***@company.co.uk",
+    "us***@example.org",
+    "us***@test.com",
+    "su***@test.com"
+  ],
+  "urls": [
+    "https://www.example.com",
+    "https://subdomain.example.org/page",
+    "https://example.com/search?q=test&page=1"
+  ],
+  "phones": [
+    "(555) 123-4567",
+    "555-987-6543",
+    "555.111.2222",
+    "555 123 4567",
+    "(555) 999-8888"
+  ],
+  "credit_cards": [
+    "****3456",
+    "****3456"
+  ],
+  "times": [
+    "14:30",
+    "09:15",
+    "2:30",
+    "11:45",
+    "9:00",
+    "12:30",
+    "2:30 PM",
+    "11:45 AM",
+    "9:00 am",
+    "12:30 PM"
+  ],
+  "html_tags": [
+    "<p>",
+    "<div class=\"container\">",
+    "<img src=\"logo.png\" alt=\"Logo\">"
+  ],
+  "hashtags": [
+    "#python",
+    "#regex",
+    "#coding",
+    "#ThisIsAHashtag",
+    "#hashtag"
+  ],
+  "currency_amounts": [
+    "$19.99",
+    "$1,234.56",
+    "$9.00",
+    "$100",
+    "$42.00"
+  ]
+}
+
+--- Summary ---
+
+Emails: 6 found
+Urls: 3 found
+Phones: 5 found
+Credit Cards: 2 found
+Times: 10 found
+Html Tags: 3 found
+Hashtags: 5 found
+Currency Amounts: 5 found
+
+
+Note: Emails and credit card numbers are masked in the output to protect
+sensitive data. Only the last 4 digits of cards are shown, and only part
+of each email is shown.

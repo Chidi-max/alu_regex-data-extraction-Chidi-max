@@ -1,0 +1,3 @@
+Normal text: user@example.com and (555) 123-4567.
+<script>alert('bad')</script>
+More normal text here.
